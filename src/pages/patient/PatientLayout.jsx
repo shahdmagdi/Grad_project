@@ -21,7 +21,7 @@ const PatientLayout = () => {
   ];
 
   const headerStyle = {
-    backgroundColor: '#831843',
+    backgroundColor: '#e69ebb',
     padding: '15px 30px',
     display: 'flex',
     justifyContent: 'space-between',
@@ -41,10 +41,11 @@ const PatientLayout = () => {
   };
 
   const logoImageStyle = {
-    width: '40px',
-    height: '40px',
-    objectFit: 'contain',
-  };
+  width: '60px',
+  height: '60px',
+  objectFit: 'contain',
+  transform: 'scale(3.2)',
+};
 
   const logoTextStyle = {
     fontSize: '20px',

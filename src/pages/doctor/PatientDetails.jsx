@@ -760,7 +760,7 @@ const HistoryTab = ({ patientId, patientName }) => {
 const PatientDetails = () => {
   const { id }   = useParams();
   const navigate = useNavigate();
-  const [activeTab, setActiveTab] = useState('diagnosis');
+  const [activeTab, setActiveTab] = useState('history');
   const [patient, setPatient]     = useState(null);
   const [loading, setLoading]     = useState(true);
   const [saving,  setSaving]      = useState(false);

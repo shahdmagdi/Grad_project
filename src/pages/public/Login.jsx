@@ -105,63 +105,67 @@ const Login = () => {
     alignItems: 'center',
     justifyContent: 'center',
     backgroundColor: '#FCE7F3',
-    padding: '20px',
-  };
+    padding: '10px',   // كان 20px
+    overflow: 'hidden'
+};
 
   const formContainerStyle = {
     backgroundColor: '#ffffff',
-    padding: '40px',
+    padding: '24px',
     borderRadius: '16px',
     boxShadow: '0 10px 40px rgba(219, 39, 119, 0.15)',
     width: '100%',
     maxWidth: '420px',
-  };
+};
 
   const logoContainerStyle = {
     display: 'flex',
+    flexDirection: 'column',
     alignItems: 'center',
-    justifyContent: 'center',
-    gap: '12px',
-    marginBottom: '24px',
-  };
+    marginBottom: '4px',
+};
 
   const logoImageStyle = {
-    width: '60px',
-    height: '60px',
+    width: '190px',
+    height: '190px',
     objectFit: 'contain',
-  };
+};
 
   const logoTextStyle = {
     fontSize: '28px',
     fontWeight: '700',
     color: '#831843',
     letterSpacing: '-0.5px',
-  };
+    marginTop: '10px',
+    textAlign: 'center',
+};
 
   const logoSubtitleStyle = {
     fontSize: '14px',
     color: '#9D174D',
-    marginTop: '2px',
+    marginTop: '0px',
+    marginBottom: '8px',
     textAlign: 'center',
-  };
+};
 
   const titleStyle = {
-    fontSize: '28px',
+    fontSize: '24px',
     fontWeight: '700',
     color: '#831843',
-    marginBottom: '8px',
+    marginTop: '0px',
+    marginBottom: '6px',
     textAlign: 'center',
   };
 
   const subtitleStyle = {
     fontSize: '14px',
     color: '#9D174D',
-    marginBottom: '32px',
+    marginBottom: '16px',
     textAlign: 'center',
-  };
+};
 
   const footerStyle = {
-    marginTop: '24px',
+    marginTop: '8px',
     textAlign: 'center',
     fontSize: '14px',
     color: '#9D174D',

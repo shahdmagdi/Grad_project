@@ -19,29 +19,29 @@ const RoleSelection = () => {
     padding: '20px',
   };
 
-  const cardContainerStyle = {
+ const cardContainerStyle = {
     backgroundColor: '#ffffff',
-    padding: '48px',
+    padding: '28px',
     borderRadius: '16px',
     boxShadow: '0 10px 40px rgba(219, 39, 119, 0.15)',
     width: '100%',
     maxWidth: '600px',
     textAlign: 'center',
-  };
+};
 
   const logoContainerStyle = {
     display: 'flex',
+    flexDirection: 'column',
     alignItems: 'center',
     justifyContent: 'center',
-    gap: '12px',
-    marginBottom: '24px',
-  };
+    marginBottom: '2px',
+};
 
   const logoImageStyle = {
-    width: '60px',
-    height: '60px',
+    width: '160px',
+    height: '160px',
     objectFit: 'contain',
-  };
+};
 
   const logoTextStyle = {
     fontSize: '28px',
@@ -53,8 +53,9 @@ const RoleSelection = () => {
   const logoSubtitleStyle = {
     fontSize: '14px',
     color: '#9D174D',
-    marginTop: '2px',
-  };
+    marginTop: '0px',
+    marginBottom: '12px',
+};
 
   const titleStyle = {
     fontSize: '28px',
@@ -66,8 +67,8 @@ const RoleSelection = () => {
   const subtitleStyle = {
     fontSize: '16px',
     color: '#9D174D',
-    marginBottom: '40px',
-  };
+    marginBottom: '20px',
+};
 
   const roleContainerStyle = {
     display: 'flex',
